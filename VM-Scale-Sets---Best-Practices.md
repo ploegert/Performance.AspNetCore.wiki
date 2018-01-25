@@ -1,5 +1,6 @@
 
 ## Scale Limitations
+* [Overall VMSS Limits](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits#virtual-machine-scale-sets-limits)
 * Scale sets created from Azure Marketplace images can scale up to 1,000 VMs.  [[1]]
 * Scale sets created from custom images (VM images you create and upload yourself) can currently scale up to 300 VMs.
 
