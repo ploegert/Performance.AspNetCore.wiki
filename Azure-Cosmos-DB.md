@@ -8,3 +8,4 @@ Here is the source code: https://medium.com/@Ealsur/load-testing-azure-cosmos-db
 
 ## Performance Tips for Azure Cosmos DB & .NET
 * https://docs.microsoft.com/en-us/azure/cosmos-db/performance-tips
+* https://docs.microsoft.com/en-us/azure/cosmos-db/performance-testing
